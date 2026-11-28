@@ -952,5 +952,365 @@
     "up": 1
    }
   ]
+ },
+ {
+  "id": "kidspace/irtsiin-sar-shiljuuleh-1",
+  "page": "docs/kidspace/irtsiin-sar-shiljuuleh.md",
+  "url": "/enrollment",
+  "wait": "Нийт:",
+  "steps": [
+   {
+    "click": "00200001"
+   },
+   {
+    "click": "Хуваарь"
+   },
+   {
+    "rowCheck": "2026.11"
+   }
+  ],
+  "alt": "«Хуваарь» таб: сарын мөр сонгоод «Ирцийн сар шилжүүлэх»",
+  "marks": [
+   {
+    "n": "1.1",
+    "text": "Хуваарь"
+   },
+   {
+    "n": "1.1",
+    "text": "2026.11"
+   },
+   {
+    "n": "1.2",
+    "text": "Ирцийн сар шилжүүлэх"
+   }
+  ]
+ },
+ {
+  "id": "kidspace/irtsiin-sar-shiljuuleh-2",
+  "page": "docs/kidspace/irtsiin-sar-shiljuuleh.md",
+  "url": "/enrollment",
+  "wait": "Нийт:",
+  "steps": [
+   {
+    "click": "00200001"
+   },
+   {
+    "click": "Хуваарь"
+   },
+   {
+    "rowCheck": "2026.11"
+   },
+   {
+    "click": "Ирцийн сар шилжүүлэх"
+   },
+   {
+    "click": "Тухайн сарын ирц рүү",
+    "within": "dialog"
+   }
+  ],
+  "alt": "«Ирцийн сар шилжүүлэх» цонх: чиглэл, урьдчилан харах, шалтгаан",
+  "marks": [
+   {
+    "n": "1.3",
+    "text": "Тухайн сарын ирц рүү",
+    "within": "dialog"
+   },
+   {
+    "n": "1.4",
+    "text": "цуцлагдаж тухайн сарын",
+    "contains": true,
+    "self": true,
+    "within": "dialog"
+   },
+   {
+    "n": "1.6",
+    "text": "Шалтгаан заавал оруулна уу",
+    "within": "dialog"
+   },
+   {
+    "n": "1.6",
+    "text": "Шилжүүлэх",
+    "within": "dialog"
+   }
+  ]
+ },
+ {
+  "id": "kidspace/irtsiin-sar-shiljuuleh-3",
+  "page": "docs/kidspace/irtsiin-sar-shiljuuleh.md",
+  "url": "/kindergartens/01a1e369-55d5-7512-b84f-a3c2cc02cc4e",
+  "wait": "Тохиргоо",
+  "steps": [
+   {
+    "click": "Тохиргоо",
+    "nth": 1
+   },
+   {
+    "click": "Төлбөр дахин бодох"
+   },
+   {
+    "click": "Өмнөх сарын ирц"
+   },
+   {
+    "click": "Тухайн сарын ирц"
+   },
+   {
+    "click": "Урьдчилан харах"
+   },
+   {
+    "waitText": "гэрээ × багц"
+   }
+  ],
+  "alt": "Цэцэрлэгийн «Тохиргоо» → «Төлбөр дахин бодох»: бүх гэрээг урьдчилан харах",
+  "marks": [
+   {
+    "n": "2.1",
+    "text": "Төлбөр дахин бодох"
+   },
+   {
+    "n": "2.2",
+    "text": "Чиглэл"
+   },
+   {
+    "n": "2.2",
+    "text": "Эхлэх сар"
+   },
+   {
+    "n": "2.2",
+    "text": "Урьдчилан харах"
+   },
+   {
+    "n": "2.3",
+    "text": "гэрээ × багц",
+    "contains": true,
+    "self": true,
+    "side": "bottom"
+   },
+   {
+    "n": "2.4",
+    "text": "ж: Бүх гэрээ",
+    "contains": true
+   },
+   {
+    "n": "2.4",
+    "text": "Дахин бодох (6)"
+   }
+  ]
+ },
+ {
+  "id": "kidspace/bagts-1",
+  "page": "docs/kidspace/bagts.md",
+  "url": "/business-owners",
+  "wait": "Тохиргоо",
+  "steps": [
+   {
+    "click": "Тохиргоо",
+    "nth": 1
+   },
+   {
+    "click": "Багц"
+   },
+   {
+    "waitText": "Горим солих"
+   }
+  ],
+  "alt": "Байгууллагын «Тохиргоо» → «Багц» жагсаалт",
+  "marks": [
+   {
+    "n": "1.1",
+    "text": "Багц"
+   },
+   {
+    "n": "1.2",
+    "text": "+ Шинэ"
+   }
+  ]
+ },
+ {
+  "id": "kidspace/bagts-2",
+  "page": "docs/kidspace/bagts.md",
+  "url": "/business-owners",
+  "wait": "Тохиргоо",
+  "steps": [
+   {
+    "click": "Тохиргоо",
+    "nth": 1
+   },
+   {
+    "click": "Багц"
+   },
+   {
+    "waitText": "Горим солих"
+   },
+   {
+    "click": "+ Шинэ"
+   },
+   {
+    "fill": "Багцын нэр",
+    "value": "Өглөөний бүлэг"
+   },
+   {
+    "click": "Үйлчилгээ 1 сонгох",
+    "within": "dialog"
+   },
+   {
+    "click": "Сургалтын төлбөр",
+    "within": "dialog"
+   }
+  ],
+  "alt": "«Багц нэмэх» ① Нэр, үйлчилгээ",
+  "marks": [
+   {
+    "n": "1.3",
+    "text": "Багцын нэр",
+    "within": "dialog",
+    "self": true,
+    "up": 1
+   },
+   {
+    "n": "1.3",
+    "text": "Эхлэх сар",
+    "within": "dialog",
+    "self": true,
+    "up": 1
+   },
+   {
+    "n": "1.3",
+    "text": "Бүх элсэлтэд анхдагчаар идэвхтэй",
+    "within": "dialog"
+   },
+   {
+    "n": "1.3",
+    "text": "Сургалтын төлбөр",
+    "within": "dialog",
+    "self": true,
+    "up": 1
+   },
+   {
+    "n": "1.3",
+    "text": "Дараах ›",
+    "within": "dialog"
+   }
+  ]
+ },
+ {
+  "id": "kidspace/bagts-3",
+  "page": "docs/kidspace/bagts.md",
+  "url": "/business-owners",
+  "wait": "Тохиргоо",
+  "steps": [
+   {
+    "click": "Тохиргоо",
+    "nth": 1
+   },
+   {
+    "click": "Багц"
+   },
+   {
+    "waitText": "Горим солих"
+   },
+   {
+    "click": "+ Шинэ"
+   },
+   {
+    "fill": "Багцын нэр",
+    "value": "Өглөөний бүлэг"
+   },
+   {
+    "click": "Үйлчилгээ 1 сонгох",
+    "within": "dialog"
+   },
+   {
+    "click": "Сургалтын төлбөр",
+    "within": "dialog"
+   },
+   {
+    "click": "Дараах ›",
+    "within": "dialog"
+   }
+  ],
+  "alt": "«Багц нэмэх» ② Төлбөрийн нөхцөл",
+  "marks": [
+   {
+    "n": "1.4",
+    "text": "Горим",
+    "within": "dialog",
+    "self": true,
+    "up": 1
+   },
+   {
+    "n": "1.4",
+    "text": "Төлбөр үүсгэх өдөр",
+    "within": "dialog",
+    "self": true,
+    "up": 1
+   },
+   {
+    "n": "1.4",
+    "text": "Төлөх хугацаа (хоног)",
+    "within": "dialog",
+    "self": true,
+    "up": 1
+   },
+   {
+    "n": "1.4",
+    "text": "Дараах ›",
+    "within": "dialog"
+   }
+  ]
+ },
+ {
+  "id": "kidspace/bagts-4",
+  "page": "docs/kidspace/bagts.md",
+  "url": "/business-owners",
+  "wait": "Тохиргоо",
+  "steps": [
+   {
+    "click": "Тохиргоо",
+    "nth": 1
+   },
+   {
+    "click": "Багц"
+   },
+   {
+    "waitText": "Горим солих"
+   },
+   {
+    "click": "+ Шинэ"
+   },
+   {
+    "fill": "Багцын нэр",
+    "value": "Өглөөний бүлэг"
+   },
+   {
+    "click": "Үйлчилгээ 1 сонгох",
+    "within": "dialog"
+   },
+   {
+    "click": "Сургалтын төлбөр",
+    "within": "dialog"
+   },
+   {
+    "click": "Дараах ›",
+    "within": "dialog"
+   },
+   {
+    "click": "Дараах ›",
+    "within": "dialog"
+   }
+  ],
+  "alt": "«Багц нэмэх» ③ Хөнгөлөлт (заавал биш)",
+  "marks": [
+   {
+    "n": "1.5",
+    "text": "Хөнгөлөлтийн задаргаа",
+    "within": "dialog",
+    "self": true
+   },
+   {
+    "n": "1.5",
+    "text": "Хадгалах",
+    "within": "dialog"
+   }
+  ]
  }
 ]
