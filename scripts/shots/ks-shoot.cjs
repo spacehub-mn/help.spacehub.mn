@@ -6,7 +6,7 @@
 //   node scripts/shots/ks-shoot.cjs <id> [<id>…]
 //   node scripts/shots/ks-shoot.cjs --probe /path  # тэмдэггүй зураг scratch руу (KS_PROBE_OUT)
 //
-// ks-shots.json мөр: { id, page, url, wait?, steps?: [{click|fill|press|waitText|check, ...}], marks: [{n, text, role?, exact?, nth?}],
+// ks-shots.json мөр: { id, page, url, wait?, steps?: [{click|fill|press|waitText|check|rowCheck, ...}], marks: [{n, text, role?, exact?, nth?}],
 //                      blurText?: [..], clip?: {x,y,w,h}, full?: bool, alt }
 const fs = require("fs");
 const path = require("path");
@@ -90,6 +90,8 @@ async function runSteps(page, steps = []) {
     else if (st.press) await page.keyboard.press(st.press);
     else if (st.waitText) await page.getByText(st.waitText).first().waitFor({ timeout: 20000 });
     else if (st.check) await page.getByRole("checkbox").nth(st.check).check();
+    // rowCheck: "2026.11" — тэр бичигтэй хүснэгтийн мөрийн чагтыг дарна (нэр бичихгүйн тулд сар/кодоор).
+    else if (st.rowCheck) await page.locator("tbody tr").filter({ hasText: st.rowCheck }).first().locator('input[type=checkbox],button[role=checkbox]').first().click();
     await idle(page);
   }
 }
@@ -188,7 +190,8 @@ async function toWebp(page, png, file) {
 
 (async () => {
   const browser = await chromium.launch();
-  const ctx = await browser.newContext({ viewport: { width: W, height: H }, locale: "mn-MN" });
+  // serviceWorkers: block — апп-ын push service worker headless Chromium-ыг унагадаг (page crashed).
+  const ctx = await browser.newContext({ viewport: { width: W, height: H }, locale: "mn-MN", serviceWorkers: "block" });
   const page = await ctx.newPage();
   await login(page);
   if (probe) {
