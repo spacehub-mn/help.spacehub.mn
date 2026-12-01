@@ -7,7 +7,7 @@ const group = (label, items) => ({ type: "category", label, collapsed: true, cla
 module.exports = {
   kidspace: [
     { type: "doc", id: "index", label: "🏫 Нүүр" },
-    group("🚀 Эхлэх", ["nevtruulelt/index", "tutorial/sar-buriin-ajil", "tutorial/shine-jil", "tutorial/huuhed-garah", "role/menejer", "role/bagsh"]),
+    group("🚀 Эхлэх", ["nevtruulelt/index", "posapi-zovshoorol", "tutorial/sar-buriin-ajil", "tutorial/shine-jil", "tutorial/huuhed-garah", "role/menejer", "role/bagsh"]),
     group("❓ Түгээмэл асуулт", ["asuult/elselt", "asuult/tolbor", "asuult/irts", "asuult/tolult", "asuult/harilsaa", "asuult/baiguullaga", "asuult/nevtreh", "nehemjleh-uusgeegui", "sms-ochoogui", "erhgui"]),
     group("💡 Ойлголт", ["glossary", "concepts/elselt-buleg-jil", "concepts/tolbor-urgal", "concepts/honglolt-butsaalt", "concepts/irts-tolbor", "concepts/tolov"]),
     doc("tsetserlegiin-toim"),
