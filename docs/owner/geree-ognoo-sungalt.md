@@ -4,7 +4,7 @@ sidebar_label: Огноо засах, сунгах, шинэчлэх — аль 
 type: oilgolt
 roles: [owner, menejer]
 updated: 2026-12-03
-verified_commit: 5f8c22a1
+verified_commit: e24b7cb8
 keywords:
   - "гэрээний огноо засах"
   - "дуусах огноо"
