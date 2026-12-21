@@ -60,6 +60,7 @@ function deployRef() {
 const REF = opt("--ref", "") || deployRef() || "origin/master";
 const APP_REPO = opt("--app-repo", localPath("appRepo"));
 const KIDSPACE_REPO = opt("--kidspace-repo", localPath("kidspaceRepo"));
+const AUTOBOT_REPO = opt("--autobot-repo", localPath("autobotRepo"));
 const DOCS = opt("--docs", join(ROOT, "docs")); // тестэд өөр хавтас
 
 const TYPES = ["nuur", "ehleh", "surgalt", "zaavar", "asuudal", "oilgolt", "lavlah", "hab"];
@@ -453,6 +454,12 @@ for (const file of walk(DOCS)) {
     if (!NO_GIT && existsSync(KIDSPACE_REPO) && /^[0-9a-f]{7,40}$/.test(fm.verified_commit ?? "")) {
       try { execFileSync("git", ["-C", KIDSPACE_REPO, "cat-file", "-e", `${fm.verified_commit}^{commit}`], { stdio: "ignore" }); }
       catch { add("E", "E-fm", `verified_commit ${fm.verified_commit} KidSpace repo-д олдсонгүй`); }
+    }
+  } else if (fm.verified_repo === "autobot") {
+    // Autobot (Jargaa) хуудас (docs/autobot): commit нь Autobot repo-д байх ёстой; Spacehub кодын репогоор шалгахгүй
+    if (!NO_GIT && existsSync(AUTOBOT_REPO) && /^[0-9a-f]{7,40}$/.test(fm.verified_commit ?? "")) {
+      try { execFileSync("git", ["-C", AUTOBOT_REPO, "cat-file", "-e", `${fm.verified_commit}^{commit}`], { stdio: "ignore" }); }
+      catch { add("E", "E-fm", `verified_commit ${fm.verified_commit} Autobot repo-д олдсонгүй`); }
     }
   } else if (gitOk && fm.verified_commit && /^[0-9a-f]{7,40}$/.test(fm.verified_commit)) {
     const changed = changedSince(fm.verified_commit);

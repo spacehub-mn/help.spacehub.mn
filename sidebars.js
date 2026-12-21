@@ -94,6 +94,13 @@ const sidebars = {
     group("4. 🆘 Асуудал гарвал", ["app-ajillahgui"]),
   ],
   // KidSpace — help.kidspace.mn (kidspace-site/sidebars.js).
+  // Autobot (Jargaa) — сургалтын админы тусламж (docs/autobot).
+  autobot: [
+    { type: "doc", id: "autobot/index", label: "🏠 Autobot нүүр" },
+    group("1. 📚 Сургалт", ["autobot/surgalt-eremb", "autobot/sar-uusgeh", "autobot/hicheel-tugeeh"], false),
+    group("2. 🧑‍🏫 Ментор, уулзалт", ["autobot/mentor-tomiloh", "autobot/uulzalt-uusgeh"], false),
+    group("3. 🧾 Элсэлт", ["autobot/zahialgiin-dun"], false),
+  ],
 };
 
 // Дэд дугаар (10-27 «дэд дугаарууд бас ашиглах»): 1. → 1.1 → 4.1.1. Дугаарыг CSS counters() тавина
