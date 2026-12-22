@@ -968,48 +968,6 @@
     ]
   },
   {
-    "id": "owner/nehemjleh-ilgeeh",
-    "page": "docs/owner/nehemjleh-ilgeeh.md",
-    "nav": [
-      "Тооцоо",
-      "Нэхэмжлэх"
-    ],
-    "waitTh": "Илгээлт",
-    "width": 1920,
-    "clip": "auto",
-    "alt": "Нэхэмжлэх илгээх: 2.1 цэс, 2.2 нэхэмжлэх сонгох, 2.3 SMS / имэйл / мэдэгдэл",
-    "marks": [
-      {
-        "n": "2.1",
-        "tree": "Нэхэмжлэх",
-        "label": "Цэс"
-      },
-      {
-        "n": "2.2",
-        "rowCheck": true,
-        "label": "Сонгох"
-      },
-      {
-        "n": "2.3",
-        "btn": "мессежээр илгээх бол",
-        "label": "SMS"
-      },
-      {
-        "n": "2.3",
-        "btn": "цахим шуудангаар",
-        "label": "Имэйл"
-      },
-      {
-        "n": "2.3",
-        "btn": "утасны аппаар илгээх",
-        "label": "Мэдэгдэл"
-      }
-    ],
-    "blurTh": [
-      "Гүйлгээний утга"
-    ]
-  },
-  {
     "id": "owner/avto-ajil",
     "page": "docs/owner/avto-tootsoo-garaagui.md",
     "nav": [
@@ -1955,29 +1913,6 @@
       }
     ],
     "waitTh": "Хүлээх"
-  },
-  {
-    "id": "owner/list/contractclose-1",
-    "page": "docs/owner/list/contractsublists.md",
-    "nav": [
-      "Менежмент",
-      "Гэрээ хаах"
-    ],
-    "url": "ContractClose_ListView",
-    "waitTh": "Код",
-    "width": 1920,
-    "clip": "auto",
-    "padLeft": 40,
-    "padRight": 200,
-    "alt": "Гэрээ хаах жагсаалтын toolbar: Гэрээ сэргээх",
-    "marks": [
-      {
-        "btn": "Гэрээ сэргээх",
-        "exact": true,
-        "label": "Гэрээ сэргээх",
-        "below": true
-      }
-    ]
   },
   {
     "id": "owner/list/contractextend-1",
