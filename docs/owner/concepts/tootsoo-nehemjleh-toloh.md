@@ -37,4 +37,4 @@ Spacehub-ийн мөнгөний урсгал 4 алхамтай. «Яагаад
 
 ## 🔗 Холбоотой
 - [Төлбөр](/owner/list/Bill_ListView) · [Нэхэмжлэх](/owner/list/InvoiceBill_ListView) · [Төлөлт](/owner/list/Sale_ListView) · [Дансны хуулга](/owner/list/Statement_ListView)
-- [Сарын тооцоо](/owner/sar-tootsoo) · [Нэхэмжлэх илгээх](/owner/nehemjleh-ilgeeh) · [Хуулгаас төлбөр бүртгэх](/owner/huulga-tolbor)
+- [Сарын тооцоо](/owner/sar-tootsoo) · [Нэхэмжлэх илгээх](/owner/nehemjleh-ilgeeh) · [Хуулгаас төлбөр бүртгэх](/owner/huulga-tolbor) · [Тухайн өдрийн үлдэгдэл харах](/owner/tuhain-udriin-uldegdel)
