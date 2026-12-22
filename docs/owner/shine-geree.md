@@ -4,7 +4,7 @@ sidebar_label: Шинэ гэрээ бүртгэх
 type: zaavar
 roles: [owner, nyagtlan, menejer]
 updated: 2026-12-22
-verified_commit: 72fd94ec
+verified_commit: 97dea53
 keywords:
   - "шинэ гэрээ"
   - "гэрээ бүртгэх"
