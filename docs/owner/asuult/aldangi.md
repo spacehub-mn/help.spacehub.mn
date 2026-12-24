@@ -4,7 +4,7 @@ sidebar_label: Алданги
 type: hab
 roles: [owner, nyagtlan]
 updated: 2026-12-24
-verified_commit: c68c602
+verified_commit: 50101fe9
 keywords:
   - "алданги тохируулах"
   - "өдрийн тогтмол алданги"

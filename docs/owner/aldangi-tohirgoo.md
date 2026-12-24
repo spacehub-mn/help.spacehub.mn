@@ -4,7 +4,7 @@ sidebar_label: Алдангийн тохиргоо
 type: zaavar
 roles: [owner, nyagtlan]
 updated: 2026-12-24
-verified_commit: 3bcd2e1
+verified_commit: 50101fe9
 imgmap_skip: "1.4 доош гүйлгэхэд · 1.5 доош гүйлгэхэд · 1.6 доош гүйлгэхэд · 1.7 доош гүйлгэхэд · 1.8 доош гүйлгэхэд · 2.1 гэрээний жагсаалтад · 2.2 гэрээний картад · 2.4 Хадгал товч"
 keywords:
   - "алдангийн тохиргоо"

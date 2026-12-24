@@ -4,7 +4,7 @@ sidebar_label: Алданги
 type: oilgolt
 roles: [owner, nyagtlan]
 updated: 2026-12-24
-verified_commit: 7dcd852
+verified_commit: 50101fe9
 keywords:
   - "алданги"
   - "алданги цуцлах"
