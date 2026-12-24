@@ -75,6 +75,7 @@ const sidebars = {
       "owner/nehemjleh-dun-zoroh",
       "owner/iluu-tololt",
       "owner/negtgel-geree-dutuu",
+      "owner/tailan-taarahgui",
       "owner/nehemjleh-tamga",
       "owner/shine-geree-aldaa",
       "owner/gatsah-udaan",
