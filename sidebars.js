@@ -57,7 +57,7 @@ const sidebars = {
       ]),
       group("Тайлан", ["owner/list/reports"]),
     ]),
-    group("6. ⚙️ Тохиргоо, өөрчлөлт", ["owner/shine-geree", "owner/geree-shalgah", "owner/tohirgoo", "owner/aldangi-tohirgoo", "owner/une-oorchloh", "owner/geree-buunuur-sungah", "owner/geree-ognoo-sungalt", "owner/obiekt-uusgeh", "owner/obiekt-talbai-nemeh", "owner/geree-talbai", "owner/hereglegch-idevhgui", "owner/tooluur", "owner/tooluur-sheet", "owner/tureesiin-negj-m2"]),
+    group("6. ⚙️ Тохиргоо, өөрчлөлт", ["owner/shine-geree", "owner/geree-shalgah", "owner/tohirgoo", "owner/aldangi-tohirgoo", "owner/une-oorchloh", "owner/geree-buunuur-sungah", "owner/geree-ognoo-sungalt", "owner/obiekt-uusgeh", "owner/obiekt-talbai-nemeh", "owner/geree-talbai", "owner/hereglegch-idevhgui", "owner/tooluur", "owner/tooluur-2-gereend", "owner/tooluur-sheet", "owner/tureesiin-negj-m2"]),
     group("7. 🆘 Асуудал гарвал", [
       "owner/tugeemel-asuult",
       group("❓ Сэдвээр", [
@@ -70,9 +70,12 @@ const sidebars = {
       "owner/jagsaalt-hooson-shuult",
       "owner/hugatsaa-songoh",
       "owner/erhgui-nevtreh",
+      "owner/bank-holbolt",
       "owner/avto-tootsoo-garaagui",
       "owner/nehemjleh-dun-zoroh",
+      "owner/iluu-tololt",
       "owner/negtgel-geree-dutuu",
+      "owner/tailan-taarahgui",
       "owner/nehemjleh-tamga",
       "owner/shine-geree-aldaa",
       "owner/gatsah-udaan",
