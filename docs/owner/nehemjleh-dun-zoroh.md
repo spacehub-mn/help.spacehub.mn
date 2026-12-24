@@ -4,7 +4,7 @@ sidebar_label: Нэхэмжлэхийн дүн зөрж байна
 type: asuudal
 roles: [owner, nyagtlan]
 updated: 2026-12-24
-verified_commit: 7dcd852
+verified_commit: 50101fe9
 imgmap_skip: "4.1 жагсаалтад · 4.5 хадгалсны дараа · 4.6 жагсаалтын товч"
 keywords:
   - "барьцааг орлогод авсан төлөлт тусахгүй"
