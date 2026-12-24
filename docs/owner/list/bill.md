@@ -4,7 +4,7 @@ sidebar_label: Төлбөр
 type: lavlah
 roles: [owner, nyagtlan]
 updated: 2026-12-24
-verified_commit: 5f8c22a1
+verified_commit: 50101fe9
 keywords:
   - "Төлбөр жагсаалт"
   - "тооцоо цуцлах"

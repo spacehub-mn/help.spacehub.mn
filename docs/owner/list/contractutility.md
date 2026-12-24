@@ -4,7 +4,7 @@ sidebar_label: Тоолуур ашиглалт
 type: lavlah
 roles: [owner, nyagtlan, menejer]
 updated: 2026-12-24
-verified_commit: 97dea53
+verified_commit: 50101fe9
 keywords:
   - "Тоолуур ашиглалт"
   - "тоолуурын заалт"
