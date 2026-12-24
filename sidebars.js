@@ -70,6 +70,7 @@ const sidebars = {
       "owner/jagsaalt-hooson-shuult",
       "owner/hugatsaa-songoh",
       "owner/erhgui-nevtreh",
+      "owner/bank-holbolt",
       "owner/avto-tootsoo-garaagui",
       "owner/nehemjleh-dun-zoroh",
       "owner/negtgel-geree-dutuu",
