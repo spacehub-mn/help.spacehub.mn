@@ -2,7 +2,7 @@
 type: zaavar
 roles: [owner, nyagtlan, menejer]
 updated: 2026-12-24
-verified_commit: 66f98448
+verified_commit: 50101fe9
 sidebar_position: 5
 keywords:
   - "Е-баримт автоматаар үүсдэг тохиргоо яаж хийх вэ"

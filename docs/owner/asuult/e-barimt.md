@@ -4,7 +4,7 @@ sidebar_label: Е-баримт
 type: hab
 roles: [owner, nyagtlan, menejer]
 updated: 2026-12-24
-verified_commit: 5fa824f
+verified_commit: 50101fe9
 keywords:
   - "е-баримт автоматаар"
   - "баримт иргэнээр гарсан"

@@ -4,7 +4,7 @@ sidebar_label: Е-баримт гарах нөхцөл
 type: oilgolt
 roles: [owner, nyagtlan]
 updated: 2026-12-24
-verified_commit: 97dea53
+verified_commit: 50101fe9
 keywords:
   - "е-баримт гараагүй"
   - "сугалаатай сугалаагүй"
