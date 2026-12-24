@@ -90,6 +90,8 @@ export default function Root({ children }) {
     const fit = (img) => {
       if (!img.naturalWidth) return;
       img.style.width = `${img.naturalWidth / 2}px`;
+      // Аппын дэлгэцийн зураг (1080px өргөн) утсанд багтана: 390px-д тэмдэг ~21px, уншигдана. Вэбийн өргөн зураг гүйлгэгдэнэ.
+      if (img.naturalWidth === 1080) { img.style.maxWidth = "100%"; return; }
       img.style.maxWidth = "none";
       img.parentElement?.classList.add("img-scroll");
     };
