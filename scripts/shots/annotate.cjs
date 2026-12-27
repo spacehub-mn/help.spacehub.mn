@@ -50,6 +50,7 @@ const BADGE = 64;
         let top = Math.min(Math.max(0, (m.below ? y + m.h : y) - B / 2), c.h - B);
         if (m.under) top = Math.min(y + m.h + 8, c.h - B); // under: дугаар хүрээнээс бүтэн доор
         if (m.left) { left = Math.max(0, x - w - 12); top = Math.min(Math.max(0, y + m.h / 2 - B / 2), c.h - B); }
+        if (m.bx != null) { left = m.bx - c.x; top = m.by - c.y; } // bx, by: дугаарын зүүн дээд цэг (талбарын хоосон зайд)
         for (let k = 0; k < 8 && placed.some((p) => left < p.left + p.w + 6 && p.left < left + w + 6 && Math.abs(p.top - top) < B); k++) left = Math.min(left + w + 12, c.w - w);
         placed.push({ left, top, w });
         g.shadowColor = "rgba(0,0,0,.45)"; g.shadowBlur = 10;
