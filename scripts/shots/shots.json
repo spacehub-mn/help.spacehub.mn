@@ -2581,118 +2581,6 @@
     "padLeft": 300
   },
   {
-    "id": "owner/list/statementlog",
-    "page": "docs/owner/list/statementlog.md",
-    "nav": [
-      "Автоматжуулалт",
-      "Дансны хуулга"
-    ],
-    "url": "StatementLog_ListView",
-    "width": 1600,
-    "clipHeight": 520,
-    "alt": "Хуулга таталт жагсаалт: Код, Байгууллага, Нийт татсан хуулганы тоо, Хамгийн сүүлд ажилласан",
-    "marks": [
-      {
-        "th": "Код",
-        "n": "1.1",
-        "label": "1.1"
-      },
-      {
-        "th": "Байгууллага",
-        "n": "1.2",
-        "label": "1.2"
-      },
-      {
-        "th": "Хамгийн сүүлд ажилласан",
-        "n": "1.3",
-        "label": "1.3"
-      },
-      {
-        "th": "Нийт татсан хуулганы тоо",
-        "n": "1.4",
-        "label": "1.4"
-      }
-    ]
-  },
-  {
-    "id": "owner/tohirgoo-1",
-    "page": "docs/owner/tohirgoo.md",
-    "nav": [
-      "Менежмент",
-      "Байгууллага"
-    ],
-    "url": "PropertyOwner_ListView",
-    "width": 1920,
-    "rowOpen": 2,
-    "rowHas": "^\\s*10\\s+Рентхаб",
-    "clip": {
-      "x": 285,
-      "y": 620,
-      "width": 545,
-      "height": 215
-    },
-    "alt": "Байгууллагын карт: Нэмэлт тохиргоо холбоос",
-    "marks": [
-      {
-        "field": "Нэмэлт тохиргоо",
-        "n": "1.1",
-        "label": "1.1"
-      }
-    ]
-  },
-  {
-    "id": "owner/tohirgoo-2",
-    "page": "docs/owner/tohirgoo.md",
-    "nav": [
-      "Менежмент",
-      "Байгууллага"
-    ],
-    "url": "PropertyOwner_ListView",
-    "width": 1920,
-    "rowOpen": 2,
-    "rowHas": "^\\s*10\\s+Рентхаб",
-    "open": {
-      "field": "Нэмэлт тохиргоо"
-    },
-    "mustSee": "Мэдэгдэл илгээх доод үлдэгдэл",
-    "clip": "dialog",
-    "dialogPadX": 0,
-    "alt": "Бусад тохиргоо цонх: табууд, хэсгүүд, Хадгал",
-    "marks": [
-      {
-        "text": "Нэмэлт тохиргоо",
-        "exact": true,
-        "n": "1.2",
-        "label": "1.2"
-      },
-      {
-        "text": "Үндсэн тохиргоо",
-        "exact": true,
-        "n": "1.3",
-        "label": "1.3"
-      },
-      {
-        "text": "Төлбөр, Төлөлт нэгтгэл бодох",
-        "exact": true,
-        "n": "1.4",
-        "label": "1.4"
-      },
-      {
-        "text": "Алданги тохиргоо",
-        "exact": true,
-        "n": "1.5",
-        "label": "1.5"
-      },
-      {
-        "btn": "Хадгал",
-        "last": true,
-        "exact": true,
-        "n": "1.6",
-        "label": "1.6"
-      }
-    ]
-  },
-  {
     "id": "owner/obiekt-samvar-1",
     "page": "docs/owner/obiekt-samvar.md",
     "nav": [
@@ -2866,57 +2754,6 @@
     ]
   },
   {
-    "page": "docs/owner/nuuts-ug-solih.md",
-    "nav": [
-      "Менежмент",
-      "Дашборд"
-    ],
-    "navOnly": true,
-    "noTable": true,
-    "id": "owner/nuuts-ug-solih-2",
-    "clip": "dialog",
-    "preClick": [
-      {
-        "sel": "button.account-button",
-        "wait": 1000
-      },
-      {
-        "btn": "Нууц үг солих",
-        "exact": true,
-        "wait": 4000
-      }
-    ],
-    "open": {
-      "btn": "Нууц үг солих",
-      "exact": true
-    },
-    "mustSee": "Хуучин нууц үг",
-    "alt": "Нууц үг солих цонх: Хуучин нууц үг, Шинэ нууц үг, Нууц үг баталгаажуул, За",
-    "marks": [
-      {
-        "n": "1.4",
-        "field": "Хуучин нууц үг",
-        "label": "Хуучин нууц үг"
-      },
-      {
-        "n": "1.5",
-        "field": "Шинэ нууц үг",
-        "label": "Шинэ нууц үг"
-      },
-      {
-        "n": "1.5",
-        "field": "Нууц үг баталгаажуул",
-        "label": "Нууц үг баталгаажуул"
-      },
-      {
-        "n": "1.6",
-        "btn": "За",
-        "exact": true,
-        "label": "За"
-      }
-    ]
-  },
-  {
     "id": "owner/utas-veb-1",
     "page": "docs/owner/utas-veb.md",
     "url": "Contract_ListView",
@@ -2931,53 +2768,6 @@
         "n": "1",
         "rowCheck": true,
         "label": "1"
-      }
-    ]
-  },
-  {
-    "id": "owner/nuuts-ug-sergeeh-1",
-    "page": "docs/owner/nuuts-ug-sergeeh.md",
-    "anon": true,
-    "noTable": true,
-    "alt": "Нэвтрэх хуудас: Нууц үгээ мартсан уу? холбоос",
-    "marks": [
-      {
-        "n": "1.1",
-        "btn": "Нууц үгээ мартсан уу?",
-        "exact": true,
-        "label": "Нууц үгээ мартсан уу?"
-      }
-    ],
-    "clip": {
-      "x": 560,
-      "y": 270,
-      "width": 480,
-      "height": 470
-    }
-  },
-  {
-    "id": "owner/nuuts-ug-sergeeh-2",
-    "page": "docs/owner/nuuts-ug-sergeeh.md",
-    "anon": true,
-    "noTable": true,
-    "clip": "dialog",
-    "open": {
-      "btn": "Нууц үгээ мартсан уу?",
-      "exact": true
-    },
-    "mustSee": "Нэвтрэх нэр эсвэл утас",
-    "alt": "Нууц үг сэргээх цонх: Нэвтрэх нэр эсвэл утас, Код авах",
-    "marks": [
-      {
-        "n": "1.2",
-        "field": "Нэвтрэх нэр эсвэл утас",
-        "label": "Нэвтрэх нэр эсвэл утас"
-      },
-      {
-        "n": "1.2",
-        "btn": "Код авах",
-        "exact": true,
-        "label": "Код авах"
       }
     ]
   },
@@ -3176,46 +2966,6 @@
     ]
   },
   {
-    "id": "owner/aldangi-tohirgoo-1",
-    "page": "docs/owner/aldangi-tohirgoo.md",
-    "nav": ["Менежмент", "Байгууллага"],
-    "url": "PropertyOwner_ListView",
-    "width": 1920,
-    "rowOpen": 2,
-    "rowHas": "^\\s*10\\s+Рентхаб",
-    "open": { "field": "Нэмэлт тохиргоо" },
-    "mustSee": "Алданги тооцно",
-    "clip": "dialog",
-    "dialogPadX": 0,
-    "alt": "Байгууллагын Нэмэлт тохиргоо: Алданги тохиргоо хэсэг",
-    "marks": [
-      { "text": "Алданги тооцно", "exact": true, "n": "1.1", "label": "1.1" },
-      { "text": "Алданги тооцох арга", "exact": true, "n": "1.2", "label": "1.2" },
-      { "text": "Алданги хүү", "exact": true, "n": "1.3", "label": "1.3" }
-    ]
-  },
-  {
-    "id": "owner/aldangi-tohirgoo-2",
-    "page": "docs/owner/aldangi-tohirgoo.md",
-    "nav": ["Менежмент", "Гэрээ"],
-    "url": "Contract_ListView",
-    "width": 1600,
-    "height": 1000,
-    "rowOpen": 4,
-    "rowHas": "101130",
-    "wait": 5000,
-    "tab": "Үндсэн мэдээлэл",
-    "open": { "field": "Нэмэлт тохиргоо", "link": true, "tries": 20 },
-    "mustSee": "Гэрээнд өөрчлөх",
-    "clip": "dialog",
-    "dialogPadX": 0,
-    "blurField": ["Гэрээ дугаар"],
-    "alt": "Гэрээний Нэмэлт тохиргоо: Гэрээнд өөрчлөх",
-    "marks": [
-      { "field": "Гэрээнд өөрчлөх", "item": true, "inside": true, "n": "2.3", "label": "2.3" }
-    ]
-  },
-  {
     "id": "owner/nehemjleh-tamga-1",
     "page": "docs/owner/nehemjleh-tamga.md",
     "nav": ["Менежмент", "Байгууллага"],
@@ -3247,23 +2997,6 @@
       { "text": "Нэхэмжлэхийн задаргаа", "exact": true, "n": "4.2", "label": "4.2" },
       { "field": "Огноо", "whole": true, "n": "4.3", "label": "4.3" },
       { "btn": "Хадгал", "exact": true, "n": "4.4", "label": "4.4" }
-    ]
-  },
-  {
-    "id": "owner/ai-tuslah-1",
-    "page": "docs/owner/ai-tuslah.md",
-    "nav": ["Менежмент", "Гэрээ"],
-    "url": "Contract_ListView",
-    "width": 1600,
-    "height": 1000,
-    "wait": 5000,
-    "open": { "sel": ".chatbot-fab" }, "closeSel": "button.chatbot-close",
-    "mustSee": "Spacehub AI Туслах",
-    "noTable": true,
-    "clip": { "x": 1030, "y": 250, "width": 570, "height": 750 },
-    "alt": "Spacehub AI Туслах цонх: санал болгосон асуултууд, Мессеж бичих талбар",
-    "marks": [
-      { "input": "Мессеж бичих", "n": "1.2", "label": "1.2", "left": true }
     ]
   },
   {

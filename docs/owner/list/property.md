@@ -106,4 +106,4 @@ keywords:
 «Хуучирсан талбай» тэмдэгтэй байж магадгүй. → [Хуучирсан талбайг сэргээх](#talbai-sergeeh)
 
 ## 🔗 Холбоотой
-- [Объектын самбар](/owner/obiekt-samvar) · [Байгууллага](/owner/list/PropertyOwner_ListView) · [Гэрээ](/owner/list/Contract_ListView)
+- [3D Объект](/owner/obiekt-samvar) · [Байгууллага](/owner/list/PropertyOwner_ListView) · [Гэрээ](/owner/list/Contract_ListView)
